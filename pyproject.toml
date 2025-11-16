@@ -1,0 +1,10 @@
+[project]
+name = "recsys"
+version = "0.1.0"
+description = "CF + content-based recommender playground"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib", "seaborn", "torch"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
